@@ -4,10 +4,10 @@
 Summary:	Notification Daemon
 Name:		notification-daemon
 Version:	3.20.0
-Release:	3
+Release:	4
 License:	GPLv2+
 Group:		System/Servers
-Url:		https://www.galago-project.org/
+Url:		https://www.gnome.org/
 Source0:	http://ftp.gnome.org/pub/GNOME/sources/notification-daemon/%{url_ver}/%{name}-%{version}.tar.xz
 
 BuildRequires:	autoconf
